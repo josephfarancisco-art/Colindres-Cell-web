@@ -10,8 +10,8 @@ const STORE = {
   name: "Colindres Cell",
   slogan: "Soluciones móviles a tu alcance",
 
-  whatsappNumber: "50497936855",
-  whatsappDisplay: "9793-6855",
+  whatsappNumber: "50493090606",
+  whatsappDisplay: "93090606",
 
   addressTitle: "Cofradía, Cortés",
   addressText: "Rancho Mescalar, 3 cuadras adentro después de la Iglesia Rosa de Sarón.",
